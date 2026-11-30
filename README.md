@@ -197,11 +197,8 @@
 ### 🗄️ Databases & ORM
 <div align="center">
 
-<a href="https://www.postgresql.org/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-336791.svg?style=for-the-badge&logo=postgresql&logoColor=white" height="40"/></a>
 <a href="https://www.mysql.com/" target="_blank"><img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" height="40"/></a>
 <a href="https://www.sqlite.org/" target="_blank"><img src="https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" height="40"/></a>
-<a href="https://www.mongodb.com/" target="_blank"><img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" height="40"/></a>
-
 </div>
 
 ### ☁️ Cloud & DevOps
@@ -209,8 +206,6 @@
 
 <a href="https://cloud.google.com/" target="_blank"><img src="https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" height="40"/></a>
 <a href="https://www.microsoft.com/" target="_blank"><img src="https://img.shields.io/badge/Microsoft-5E5E5E.svg?style=for-the-badge&logo=microsoft&logoColor=white" height="40"/></a>
-<a href="https://azure.microsoft.com/" target="_blank"><img src="https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" height="40"/></a>
-<a href="https://www.oracle.com/cloud/" target="_blank"><img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" height="40"/></a>
 <a href="https://vercel.com/" target="_blank"><img src="https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" height="40"/></a>
 <a href="https://www.docker.com/" target="_blank"><img src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" height="40"/></a>
 <a href="https://www.linux.org/" target="_blank"><img src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" height="40"/></a>
@@ -223,12 +218,6 @@
 <a href="https://www.arduino.cc/" target="_blank"><img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" height="40"/></a>
 <a href="https://www.raspberrypi.com/" target="_blank"><img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi&logoColor=white" height="40"/></a>
 <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" height="40"/></a>
-<a href="https://www.nvidia.com/" target="_blank"><img src="https://img.shields.io/badge/NVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white" height="40"/></a>
-
-</div>
-
-<div align="center">
-
 <a href="https://en.wikipedia.org/wiki/Internet_of_things" target="_blank"><img src="https://img.shields.io/badge/IoT-00C853?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Robotics" target="_blank"><img src="https://img.shields.io/badge/Robotics-FF6F00?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Embedded_system" target="_blank"><img src="https://img.shields.io/badge/Embedded%20Systems-607D8B?style=for-the-badge" height="40"/></a>
@@ -243,17 +232,10 @@
 
 <a href="https://www.figma.com/" target="_blank"><img src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" height="40"/></a>
 <a href="https://www.canva.com/" target="_blank"><img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" height="40"/></a>
-<a href="https://www.adobe.com/products/photoshop.html" target="_blank"><img src="https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" height="40"/></a>
 <a href="https://www.blender.org/" target="_blank"><img src="https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white" height="40"/></a>
-<a href="https://miro.com/" target="_blank"><img src="https://img.shields.io/badge/Miro-050038?style=for-the-badge&logo=miro&logoColor=yellow" height="40"/></a>
-
-</div>
-
-<div align="center">
-
 <a href="https://en.wikipedia.org/wiki/User_interface_design" target="_blank"><img src="https://img.shields.io/badge/UI%2FUX%20Design-7B1FA2?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Website_wireframe" target="_blank"><img src="https://img.shields.io/badge/Wireframing-1565C0?style=for-the-badge" height="40"/></a>
-<a href="https://wordpress.org/" target="_blank"><img src="https://img.shields.io/badge/WordPress-%2321759B.svg?style=for-the-badge&logo=wordpress&logoColor=white" height="40"/></a>
+
 
 </div>
 
