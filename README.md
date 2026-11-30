@@ -218,9 +218,6 @@
 <a href="https://www.arduino.cc/" target="_blank"><img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" height="40"/></a>
 <a href="https://www.raspberrypi.com/" target="_blank"><img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi&logoColor=white" height="40"/></a>
 <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" height="40"/></a>
-<a href="https://en.wikipedia.org/wiki/Internet_of_things" target="_blank"><img src="https://img.shields.io/badge/IoT-00C853?style=for-the-badge" height="40"/></a>
-<a href="https://en.wikipedia.org/wiki/Robotics" target="_blank"><img src="https://img.shields.io/badge/Robotics-FF6F00?style=for-the-badge" height="40"/></a>
-<a href="https://en.wikipedia.org/wiki/Embedded_system" target="_blank"><img src="https://img.shields.io/badge/Embedded%20Systems-607D8B?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Microcontroller" target="_blank"><img src="https://img.shields.io/badge/Microcontrollers-455A64?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Sensor" target="_blank"><img src="https://img.shields.io/badge/Sensors-00897B?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Hardware_interface" target="_blank"><img src="https://img.shields.io/badge/Hardware%20Integration-1565C0?style=for-the-badge" height="40"/></a>
