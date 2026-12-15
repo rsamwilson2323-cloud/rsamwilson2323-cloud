@@ -193,15 +193,6 @@
 
 </div>
 
-
-### 🗄️ Databases & ORM
-<div align="center">
-
-<a href="https://www.mysql.com/" target="_blank"><img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" height="40"/></a>
-<a href="https://www.sqlite.org/" target="_blank"><img src="https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" height="40"/></a>
-</div>
-
-
 ### 🔌 Hardware, IoT & Robotics
 <div align="center">
 
