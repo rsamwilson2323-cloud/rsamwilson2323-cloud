@@ -35,15 +35,12 @@
 
 ### 🚀 Turning Ideas into Intelligent Solutions
 
-- 🎓 B.E. Computer Science Engineering (AI & ML) student with a passion for solving real-world problems through technology
-
-- 🤖 Exploring **Artificial Intelligence, Machine Learning, Computer Vision, Generative AI, Robotics, and Full-Stack Development**
-
-- 💡 I enjoy transforming creative ideas into practical applications—from AI-powered systems to interactive web experiences
-
-- 🛠️ Building projects with **Python, OpenCV, YOLO, MediaPipe, TensorFlow, React, JavaScript, HTML, CSS, and modern development tools**
-
-- 🌱 Every project is an opportunity to learn, improve, and create something meaningful
+- 🎓 Pursuing **B.E. Computer Science Engineering (AI & ML)**, driven by curiosity and a passion for technology.
+- 🤖 Exploring the possibilities of **Artificial Intelligence, Machine Learning, Computer Vision, Generative AI, Robotics, and Full-Stack Development**.
+- 💻 Developing practical applications, intelligent systems, interactive experiences, and creative software solutions.
+- 🛠️ Working with **Python, C, C++, OpenCV, YOLO, MediaPipe, TensorFlow, React, JavaScript, HTML, and CSS**.
+- 🔬 Experimenting with emerging technologies and turning technical concepts into functional projects.
+- 🌐 Building, improving, and sharing projects that combine innovation, creativity, and engineering.
 
 <br/>
 
@@ -77,14 +74,14 @@
 
 ### 💫 About Me
 
-* 🔭 I'm a **passionate student developer** building real-world projects
-* 🤖 Deeply interested in **AI, ML, Computer Vision & Automation**
-* 🔌 I love combining **software + hardware** to create smart systems
-* 🌱 Currently learning **Advanced Deep Learning & Full Stack Dev**
-* 💡 I don't just learn technologies — **I build with them**
-* ⚡ Fun fact: I turn simple ideas into real, working systems
-* 🚀 Passionate about creating **innovative AI-powered solutions** that solve everyday problems
-* 🧠 Constantly exploring new technologies and improving my skills through **hands-on projects & experimentation**
+- 🧩 A curious mind who enjoys exploring how things work and discovering better ways to solve problems.
+- ⚡ I believe the best way to master something is to experiment, build, break, and rebuild.
+- 🔌 Fascinated by the connection between the digital world and physical hardware.
+- 🎯 Always challenging myself to go beyond familiar boundaries and learn something new.
+- 📚 A lifelong learner who believes consistency and creativity are the keys to growth.
+- 🌍 Inspired by technology that can make everyday life smarter, simpler, and more efficient.
+- 🧠 I enjoy thinking differently, experimenting fearlessly, and turning imagination into reality.
+- 🚀 My goal is to grow into an innovative engineer who creates technology with purpose and impact.
 
 <br clear="right"/>
 
