@@ -159,11 +159,6 @@
 <a href="https://huggingface.co/" target="_blank"><img src="https://img.shields.io/badge/Hugging%20Face-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black" height="40"/></a>
 <a href="https://ai.google.dev/" target="_blank"><img src="https://img.shields.io/badge/Google%20Gemini-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white" height="40"/></a>
 <a href="https://ngrok.com/" target="_blank"><img src="https://img.shields.io/badge/ngrok-1F1E37?style=for-the-badge" height="40"/></a>
-
-</div>
-
-<div align="center">
-
 <a href="https://en.wikipedia.org/wiki/Generative_artificial_intelligence" target="_blank"><img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Large_language_model" target="_blank"><img src="https://img.shields.io/badge/LLMs-6A1B9A?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Intelligent_agent" target="_blank"><img src="https://img.shields.io/badge/AI%20Agents-FF6F00?style=for-the-badge" height="40"/></a>
@@ -177,11 +172,6 @@
 <a href="https://opencv.org/" target="_blank"><img src="https://img.shields.io/badge/OpenCV-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white" height="40"/></a>
 <a href="https://www.ultralytics.com/" target="_blank"><img src="https://img.shields.io/badge/YOLO-111111?style=for-the-badge" height="40"/></a>
 <a href="https://ai.google.dev/edge/mediapipe/solutions/guide" target="_blank"><img src="https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge&logo=google&logoColor=white" height="40"/></a>
-
-</div>
-
-<div align="center">
-
 <a href="https://en.wikipedia.org/wiki/Computer_vision" target="_blank"><img src="https://img.shields.io/badge/Computer%20Vision-1565C0?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Object_detection" target="_blank"><img src="https://img.shields.io/badge/Object%20Detection-E65100?style=for-the-badge" height="40"/></a>
 <a href="https://en.wikipedia.org/wiki/Multiple_object_tracking" target="_blank"><img src="https://img.shields.io/badge/Object%20Tracking-6A1B9A?style=for-the-badge" height="40"/></a>
