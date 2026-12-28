@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./github-banner.png" width="100%" alt="Sam Wilson | Student Developer">
+  <img src="./github-banner-top.png" width="100%" alt="Sam Wilson | Student Developer">
 </div>
 
 ---
