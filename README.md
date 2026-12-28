@@ -5,7 +5,6 @@
     alt="Sam Wilson GitHub Banner"
   />
 </p>
----
 
 <div align="center">
 
