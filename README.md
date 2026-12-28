@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./github-banner-top.png" width="100%" alt="Sam Wilson | Student Developer">
+  <img src="./github-banner-top.png" width="100%" alt="Sam Wilson GitHub Banner"/>
 </div>
 
 ---
@@ -357,9 +357,7 @@
 
   
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:ffcc00,25:00ff88,50:2afadf,75:7928ca,100:ff0080" width="100%"/>
-
+  <img src="./github-banner-bottom.png" width="100%" alt="Sam Wilson GitHub Footer"/>
 </div>
 
 ---
