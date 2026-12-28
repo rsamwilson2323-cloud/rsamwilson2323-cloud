@@ -1,7 +1,10 @@
-<div align="center">
-  <img src="./github-banner-top.png" width="100%" alt="Sam Wilson GitHub Banner"/>
-</div>
-
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/rsamwilson2323-cloud/rsamwilson2323-cloud/main/github-banner-top.png?v=2"
+    width="100%"
+    alt="Sam Wilson GitHub Banner"
+  />
+</p>
 ---
 
 <div align="center">
