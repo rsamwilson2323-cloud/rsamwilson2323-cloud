@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rsamwilson2323-cloud/rsamwilson2323-cloud/main/assets/github-banner.png" width="100%" alt="Sam Wilson | Student Developer"/>
+  <img src="./github-banner.png" width="100%" alt="Sam Wilson | Student Developer">
 </div>
-
 ---
 
 <div align="center">
