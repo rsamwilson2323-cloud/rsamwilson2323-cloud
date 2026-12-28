@@ -80,8 +80,10 @@
 - ⚡ Learn by experimenting, building, breaking, and rebuilding.
 - 🔌 Interested in AI, software, and hardware innovation.
 - 🎯 Always learning, improving, and pushing boundaries.
+- 💡 Turning creative ideas into practical projects.
+- 🌱 Believe in continuous growth, consistency, and creativity.
 - 🚀 Aspiring engineer focused on building meaningful technology.
-
+  
 <br clear="right"/>
 
 
