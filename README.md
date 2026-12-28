@@ -76,14 +76,11 @@
 
 ### 💫 About Me
 
-- 🧩 A curious mind who enjoys exploring how things work and discovering better ways to solve problems.
-- ⚡ I believe the best way to master something is to experiment, build, break, and rebuild.
-- 🔌 Fascinated by the connection between the digital world and physical hardware.
-- 🎯 Always challenging myself to go beyond familiar boundaries and learn something new.
-- 📚 A lifelong learner who believes consistency and creativity are the keys to growth.
-- 🌍 Inspired by technology that can make everyday life smarter, simpler, and more efficient.
-- 🧠 I enjoy thinking differently, experimenting fearlessly, and turning imagination into reality.
-- 🚀 My goal is to grow into an innovative engineer who creates technology with purpose and impact.
+- 🧩 Curious mind passionate about exploring and solving problems.
+- ⚡ Learn by experimenting, building, breaking, and rebuilding.
+- 🔌 Interested in AI, software, and hardware innovation.
+- 🎯 Always learning, improving, and pushing boundaries.
+- 🚀 Aspiring engineer focused on building meaningful technology.
 
 <br clear="right"/>
 
