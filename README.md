@@ -22,37 +22,10 @@
 
 ---
 
-<table align="center" border="0">
-
-<tr>
-
-<td width="35%" align="center" valign="middle">
-
-<!-- 🪪 Swinging Lanyard ID Card -->
-<img src="./SAM-ID.svg?v=1" alt="Sam Wilson ID Badge" width="300"/>
-
-</td>
-
-<td width="65%" valign="middle">
-
-### 🚀 Turning Ideas into Intelligent Solutions
-
-- 🎓 Pursuing **B.E. Computer Science Engineering (AI & ML)**, driven by curiosity and a passion for technology.
-- 🤖 Exploring the possibilities of **Artificial Intelligence, Machine Learning, Computer Vision, Generative AI, Robotics, and Full-Stack Development**.
-- 💻 Developing practical applications, intelligent systems, interactive experiences, and creative software solutions.
-- 🛠️ Working with **Python, C, C++, OpenCV, YOLO, MediaPipe, TensorFlow, React, JavaScript, HTML, and CSS**.
-- 🔬 Experimenting with emerging technologies and turning technical concepts into functional projects.
-- 🌐 Building, improving, and sharing projects that combine innovation, creativity, and engineering.
-
-<br/>
-
-> 💙 *"Building today what inspires tomorrow."*
-
-</td>
-
-</tr>
-
-</table>
+<p align="center">
+  <img src="./SAM-ID.svg?v=1" alt="Sam Wilson ID Badge" width="31%" align="middle"/>
+  <img src="./about-me.svg?v=1" alt="About Sam Wilson: B.E. CSE (AI &amp; ML) student building AI, computer vision, robotics and full-stack projects" width="64%" align="middle"/>
+</p>
 
 <br/>
 
