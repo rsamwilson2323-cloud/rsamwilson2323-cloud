@@ -1,3 +1,15 @@
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<a href="https://github.com/rsamwilson2323-cloud?tab=achievements">
+  <img src="https://img.shields.io/badge/GitHub-Achievements-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Achievements"/>
+</a>
+
+</div>
+
+
+---
 
 <div align="center">
   <img
