@@ -1,3 +1,23 @@
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=rsamwilson2323-cloud&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Achievements"/>
+
+</div>
+---
+
+## ⭐ Total Stars
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=rsamwilson2323-cloud&theme=tokyonight&hide_border=true&show_icons=true&hide=commits,issues,prs,contribs,rank" alt="GitHub Total Stars and Statistics"/>
+
+</div>
+
+---
+
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/rsamwilson2323-cloud/rsamwilson2323-cloud/main/github-banner.svg?v=1"
@@ -163,7 +183,6 @@
 ## 🔥 GitHub Streak
 
 <div align="center">
-
 
 <img src="https://streak-stats.demolab.com?user=rsamwilson2323-cloud&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 
