@@ -45,9 +45,7 @@
   <img src="./about-me-coding.svg?v=2" width="100%" alt="About Me: curious problem solver who learns by building, interested in AI, software and hardware, and aiming to build meaningful technology."/>
 </div>
 
-
 ---
-
 
 ## 🌐 Connect With Me
 
