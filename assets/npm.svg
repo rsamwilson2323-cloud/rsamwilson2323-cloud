@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 99 40" width="99" height="40" role="img" aria-label="npm">
+<style>.f{stroke-dasharray:25 75;animation:r 4s linear infinite;animation-delay:-16.8s}@keyframes r{to{stroke-dashoffset:-100}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<rect x="1" y="1" width="97" height="38" rx="10" fill="#0f0730" stroke="#3b1470" stroke-width="1.5"/>
+<rect class="f" x="1" y="1" width="97" height="38" rx="10" pathLength="100" fill="none" stroke="#c77dff" stroke-width="1.5"/><path transform="translate(14,10) scale(.833)" d="M1.763 0C.786 0 0 .786 0 1.763v20.474C0 23.214.786 24 1.763 24h20.474c.977 0 1.763-.786 1.763-1.763V1.763C24 .786 23.214 0 22.237 0zM5.13 5.323l13.837.019-.009 13.836h-3.464l.01-10.382h-3.456L12.04 19.17H5.113z" fill="#CB3837"/>
+<text x="44" y="25.5" textLength="37" lengthAdjust="spacingAndGlyphs" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">npm</text></svg>

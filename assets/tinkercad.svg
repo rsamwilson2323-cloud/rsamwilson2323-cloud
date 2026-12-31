@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145 40" width="145" height="40" role="img" aria-label="Tinkercad">
+<style>.f{stroke-dasharray:25 75;animation:r 4s linear infinite;animation-delay:-17.7s}@keyframes r{to{stroke-dashoffset:-100}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<rect x="1" y="1" width="143" height="38" rx="10" fill="#0f0730" stroke="#3b1470" stroke-width="1.5"/>
+<rect class="f" x="1" y="1" width="143" height="38" rx="10" pathLength="100" fill="none" stroke="#c77dff" stroke-width="1.5"/><path transform="translate(14,10) scale(.833)" d="m.129 20.202 14.7-9.136h7.625c.235 0 .445.188.445.445 0 .21-.092.305-.21.375l-7.222 4.323c-.47.283-.633.845-.633 1.265l-.008 2.725H24V4.362a.561.561 0 0 0-.585-.562h-8.752L0 12.893V20.2h.129z" fill="#ffffff"/>
+<text x="44" y="25.5" textLength="83" lengthAdjust="spacingAndGlyphs" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">Tinkercad</text></svg>

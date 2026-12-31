@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 115 40" width="115" height="40" role="img" aria-label="Vercel">
+<style>.f{stroke-dasharray:25 75;animation:r 4s linear infinite;animation-delay:-15.9s}@keyframes r{to{stroke-dashoffset:-100}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<rect x="1" y="1" width="113" height="38" rx="10" fill="#0f0730" stroke="#3b1470" stroke-width="1.5"/>
+<rect class="f" x="1" y="1" width="113" height="38" rx="10" pathLength="100" fill="none" stroke="#c77dff" stroke-width="1.5"/><path transform="translate(14,10) scale(.833)" d="M24 22.525H0l12-21.05 12 21.05z" fill="#ffffff"/>
+<text x="44" y="25.5" textLength="53" lengthAdjust="spacingAndGlyphs" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">Vercel</text></svg>

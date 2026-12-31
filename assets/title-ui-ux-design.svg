@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 70" width="1180" height="70" role="img" aria-label="🎨 UI/UX &amp; Design">
+<style>.f{stroke-dasharray:160 840;animation:r 6s linear infinite}@keyframes r{to{stroke-dashoffset:-1000}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<rect x="2" y="2" width="1176" height="66" rx="16" fill="#050018" stroke="#3b1470" stroke-width="2"/>
+<rect class="f" x="2" y="2" width="1176" height="66" rx="16" pathLength="1000" fill="none" stroke="#c77dff" stroke-width="3"/>
+<text x="590" y="45" text-anchor="middle" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#fff">🎨 UI/UX &amp; Design</text></svg>
