@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/rsamwilson2323-cloud/rsamwilson2323-cloud/main/github-banner-top.png?v=2"
+    src="https://raw.githubusercontent.com/rsamwilson2323-cloud/rsamwilson2323-cloud/main/github-banner.svg?v=1"
     width="100%"
     alt="Sam Wilson GitHub Banner"
   />
@@ -347,7 +347,7 @@
 
   
 <div align="center">
-  <img src="./github-banner-bottom.png" width="100%" alt="Sam Wilson GitHub Footer"/>
+  <img src="./github-banner-bottom.svg" width="100%" alt="Sam Wilson GitHub Footer"/>
 </div>
 
 ---
