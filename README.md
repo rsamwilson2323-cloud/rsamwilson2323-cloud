@@ -52,89 +52,89 @@
 ### 👨‍💻 Programming Languages
 
 <p align="center">
-  <a href="https://www.python.org/"><img src="./assets/python.svg" height="40" alt="Python"/></a>
-  <a href="https://isocpp.org/"><img src="./assets/cpp.svg" height="40" alt="C++"/></a>
-  <a href="https://en.cppreference.com/w/c"><img src="./assets/c.svg" height="40" alt="C"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/javascript.svg" height="40" alt="JavaScript"/></a>
-  <a href="https://www.typescriptlang.org/"><img src="./assets/typescript.svg" height="40" alt="TypeScript"/></a>
-  <a href="https://www.java.com/"><img src="./assets/java.svg" height="40" alt="Java"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="./assets/html5.svg" height="40" alt="HTML5"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="./assets/css3.svg" height="40" alt="CSS3"/></a>
-  <a href="https://learn.microsoft.com/en-us/powershell/"><img src="./assets/powershell.svg" height="40" alt="PowerShell"/></a>
-  <a href="https://nodejs.org/"><img src="./assets/node-js.svg" height="40" alt="Node.js"/></a>
+  <a href="https://www.python.org/"><img src="./assets/python.svg" height="32" alt="Python"/></a>
+  <a href="https://isocpp.org/"><img src="./assets/cpp.svg" height="32" alt="C++"/></a>
+  <a href="https://en.cppreference.com/w/c"><img src="./assets/c.svg" height="32" alt="C"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/javascript.svg" height="32" alt="JavaScript"/></a>
+  <a href="https://www.typescriptlang.org/"><img src="./assets/typescript.svg" height="32" alt="TypeScript"/></a>
+  <a href="https://www.java.com/"><img src="./assets/java.svg" height="32" alt="Java"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="./assets/html5.svg" height="32" alt="HTML5"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="./assets/css3.svg" height="32" alt="CSS3"/></a>
+  <a href="https://learn.microsoft.com/en-us/powershell/"><img src="./assets/powershell.svg" height="32" alt="PowerShell"/></a>
+  <a href="https://nodejs.org/"><img src="./assets/node-js.svg" height="32" alt="Node.js"/></a>
 </p>
 
 ### 🤖 Artificial Intelligence & Machine Learning
 
 <p align="center">
-  <a href="https://www.tensorflow.org/"><img src="./assets/tensorflow.svg" height="40" alt="TensorFlow"/></a>
-  <a href="https://pytorch.org/"><img src="./assets/pytorch.svg" height="40" alt="PyTorch"/></a>
-  <a href="https://keras.io/"><img src="./assets/keras.svg" height="40" alt="Keras"/></a>
-  <a href="https://scikit-learn.org/"><img src="./assets/scikit-learn.svg" height="40" alt="Scikit-Learn"/></a>
-  <a href="https://numpy.org/"><img src="./assets/numpy.svg" height="40" alt="NumPy"/></a>
-  <a href="https://pandas.pydata.org/"><img src="./assets/pandas.svg" height="40" alt="Pandas"/></a>
-  <a href="https://scipy.org/"><img src="./assets/scipy.svg" height="40" alt="SciPy"/></a>
-  <a href="https://matplotlib.org/"><img src="./assets/matplotlib.svg" height="40" alt="Matplotlib"/></a>
-  <a href="https://plotly.com/"><img src="./assets/plotly.svg" height="40" alt="Plotly"/></a>
+  <a href="https://www.tensorflow.org/"><img src="./assets/tensorflow.svg" height="32" alt="TensorFlow"/></a>
+  <a href="https://pytorch.org/"><img src="./assets/pytorch.svg" height="32" alt="PyTorch"/></a>
+  <a href="https://keras.io/"><img src="./assets/keras.svg" height="32" alt="Keras"/></a>
+  <a href="https://scikit-learn.org/"><img src="./assets/scikit-learn.svg" height="32" alt="Scikit-Learn"/></a>
+  <a href="https://numpy.org/"><img src="./assets/numpy.svg" height="32" alt="NumPy"/></a>
+  <a href="https://pandas.pydata.org/"><img src="./assets/pandas.svg" height="32" alt="Pandas"/></a>
+  <a href="https://scipy.org/"><img src="./assets/scipy.svg" height="32" alt="SciPy"/></a>
+  <a href="https://matplotlib.org/"><img src="./assets/matplotlib.svg" height="32" alt="Matplotlib"/></a>
+  <a href="https://plotly.com/"><img src="./assets/plotly.svg" height="32" alt="Plotly"/></a>
 </p>
 
 ### ✨ Generative AI & LLMs
 
 <p align="center">
-  <a href="https://openai.com/"><img src="./assets/openai.svg" height="40" alt="OpenAI"/></a>
-  <a href="https://groq.com/"><img src="./assets/groq.svg" height="40" alt="Groq"/></a>
-  <a href="https://huggingface.co/"><img src="./assets/hugging-face.svg" height="40" alt="Hugging Face"/></a>
-  <a href="https://ai.google.dev/"><img src="./assets/google-gemini.svg" height="40" alt="Google Gemini"/></a>
-  <a href="https://ngrok.com/"><img src="./assets/ngrok.svg" height="40" alt="ngrok"/></a>
+  <a href="https://openai.com/"><img src="./assets/openai.svg" height="32" alt="OpenAI"/></a>
+  <a href="https://groq.com/"><img src="./assets/groq.svg" height="32" alt="Groq"/></a>
+  <a href="https://huggingface.co/"><img src="./assets/hugging-face.svg" height="32" alt="Hugging Face"/></a>
+  <a href="https://ai.google.dev/"><img src="./assets/google-gemini.svg" height="32" alt="Google Gemini"/></a>
+  <a href="https://ngrok.com/"><img src="./assets/ngrok.svg" height="32" alt="ngrok"/></a>
 </p>
 
 ### 👁️ Computer Vision & Image Processing
 
 <p align="center">
-  <a href="https://opencv.org/"><img src="./assets/opencv.svg" height="40" alt="OpenCV"/></a>
-  <a href="https://www.ultralytics.com/"><img src="./assets/yolo.svg" height="40" alt="YOLO"/></a>
-  <a href="https://ai.google.dev/edge/mediapipe/solutions/guide"><img src="./assets/mediapipe.svg" height="40" alt="MediaPipe"/></a>
+  <a href="https://opencv.org/"><img src="./assets/opencv.svg" height="32" alt="OpenCV"/></a>
+  <a href="https://www.ultralytics.com/"><img src="./assets/yolo.svg" height="32" alt="YOLO"/></a>
+  <a href="https://ai.google.dev/edge/mediapipe/solutions/guide"><img src="./assets/mediapipe.svg" height="32" alt="MediaPipe"/></a>
 </p>
 
 ### 🔌 Hardware, IoT & Robotics
 
 <p align="center">
-  <a href="https://www.arduino.cc/"><img src="./assets/arduino.svg" height="40" alt="Arduino"/></a>
-  <a href="https://www.raspberrypi.com/"><img src="./assets/raspberry-pi.svg" height="40" alt="Raspberry Pi"/></a>
-  <a href="https://www.espressif.com/en/products/socs/esp32"><img src="./assets/esp32.svg" height="40" alt="ESP32"/></a>
+  <a href="https://www.arduino.cc/"><img src="./assets/arduino.svg" height="32" alt="Arduino"/></a>
+  <a href="https://www.raspberrypi.com/"><img src="./assets/raspberry-pi.svg" height="32" alt="Raspberry Pi"/></a>
+  <a href="https://www.espressif.com/en/products/socs/esp32"><img src="./assets/esp32.svg" height="32" alt="ESP32"/></a>
 </p>
 
 ### 🎨 UI/UX & Design
 
 <p align="center">
-  <a href="https://www.figma.com/"><img src="./assets/figma.svg" height="40" alt="Figma"/></a>
-  <a href="https://www.canva.com/"><img src="./assets/canva.svg" height="40" alt="Canva"/></a>
-  <a href="https://www.blender.org/"><img src="./assets/blender.svg" height="40" alt="Blender"/></a>
+  <a href="https://www.figma.com/"><img src="./assets/figma.svg" height="32" alt="Figma"/></a>
+  <a href="https://www.canva.com/"><img src="./assets/canva.svg" height="32" alt="Canva"/></a>
+  <a href="https://www.blender.org/"><img src="./assets/blender.svg" height="32" alt="Blender"/></a>
 </p>
 
 ### 🛠️ Developer Tools & Platforms
 
 <p align="center">
-  <a href="https://git-scm.com/"><img src="./assets/git.svg" height="40" alt="Git"/></a>
-  <a href="https://github.com/"><img src="./assets/github-platform.svg" height="40" alt="GitHub Platform"/></a>
-  <a href="https://vercel.com/"><img src="./assets/vercel.svg" height="40" alt="Vercel"/></a>
-  <a href="https://code.visualstudio.com/"><img src="./assets/vs-code.svg" height="40" alt="VS Code"/></a>
-  <a href="https://about.gitlab.com/"><img src="./assets/gitlab.svg" height="40" alt="GitLab"/></a>
-  <a href="https://www.npmjs.com/"><img src="./assets/npm.svg" height="40" alt="npm"/></a>
-  <a href="https://pnpm.io/"><img src="./assets/pnpm.svg" height="40" alt="pnpm"/></a>
-  <a href="https://bun.sh/"><img src="./assets/bun.svg" height="40" alt="Bun"/></a>
-  <a href="https://www.tinkercad.com/"><img src="./assets/tinkercad.svg" height="40" alt="Tinkercad"/></a>
-  <a href="https://replit.com/"><img src="./assets/replit.svg" height="40" alt="Replit"/></a>
-  <a href="https://n8n.io/"><img src="./assets/n8n.svg" height="40" alt="n8n"/></a>
-  <a href="https://lovable.dev/"><img src="./assets/lovable.svg" height="40" alt="Lovable"/></a>
-  <a href="https://emergent.sh/"><img src="./assets/emergent.svg" height="40" alt="Emergent"/></a>
+  <a href="https://git-scm.com/"><img src="./assets/git.svg" height="32" alt="Git"/></a>
+  <a href="https://github.com/"><img src="./assets/github-platform.svg" height="32" alt="GitHub Platform"/></a>
+  <a href="https://vercel.com/"><img src="./assets/vercel.svg" height="32" alt="Vercel"/></a>
+  <a href="https://code.visualstudio.com/"><img src="./assets/vs-code.svg" height="32" alt="VS Code"/></a>
+  <a href="https://about.gitlab.com/"><img src="./assets/gitlab.svg" height="32" alt="GitLab"/></a>
+  <a href="https://www.npmjs.com/"><img src="./assets/npm.svg" height="32" alt="npm"/></a>
+  <a href="https://pnpm.io/"><img src="./assets/pnpm.svg" height="32" alt="pnpm"/></a>
+  <a href="https://bun.sh/"><img src="./assets/bun.svg" height="32" alt="Bun"/></a>
+  <a href="https://www.tinkercad.com/"><img src="./assets/tinkercad.svg" height="32" alt="Tinkercad"/></a>
+  <a href="https://replit.com/"><img src="./assets/replit.svg" height="32" alt="Replit"/></a>
+  <a href="https://n8n.io/"><img src="./assets/n8n.svg" height="32" alt="n8n"/></a>
+  <a href="https://lovable.dev/"><img src="./assets/lovable.svg" height="32" alt="Lovable"/></a>
+  <a href="https://emergent.sh/"><img src="./assets/emergent.svg" height="32" alt="Emergent"/></a>
 </p>
 
 ### 📊 Data & Analytics
 
 <p align="center">
-  <a href="https://powerbi.microsoft.com/"><img src="./assets/power-bi.svg" height="40" alt="Power BI"/></a>
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel"><img src="./assets/excel.svg" height="40" alt="Excel"/></a>
+  <a href="https://powerbi.microsoft.com/"><img src="./assets/power-bi.svg" height="32" alt="Power BI"/></a>
+  <a href="https://www.microsoft.com/en-us/microsoft-365/excel"><img src="./assets/excel.svg" height="32" alt="Excel"/></a>
 </p>
 
 ---
