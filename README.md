@@ -1,13 +1,15 @@
-<p align="center">
+<div align="center">
   <img
     src="https://raw.githubusercontent.com/rsamwilson2323-cloud/rsamwilson2323-cloud/main/github-banner.svg?v=1"
     width="100%"
     alt="Sam Wilson GitHub Banner"
   />
-</p>
 
-<div align="center">
-  <img src="./typing.svg?v=1" width="100%" alt="Hi, I'm Sam Wilson! AI, ML, Computer Vision, IoT. I turn ideas into real working systems."/>
+  <img
+    src="./typing.svg?v=1"
+    width="100%"
+    alt="Hi, I'm Sam Wilson! AI, ML, Computer Vision, IoT. I turn ideas into real working systems."
+  />
 </div>
 
 ---
