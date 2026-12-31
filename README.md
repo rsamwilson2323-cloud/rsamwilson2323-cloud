@@ -1,15 +1,4 @@
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rsamwilson2323-cloud&theme=tokyonight&no-frame=true&margin-w=10&column=4" width="100%" alt="GitHub Achievements"/>
-
-</div>
-
-
----
-
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/rsamwilson2323-cloud/rsamwilson2323-cloud/main/github-banner.svg?v=1"
