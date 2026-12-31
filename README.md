@@ -4,12 +4,6 @@
     width="100%"
     alt="Sam Wilson GitHub Banner"
   />
-
-  <img
-    src="./typing.svg?v=1"
-    width="100%"
-    alt="Hi, I'm Sam Wilson! AI, ML, Computer Vision, IoT. I turn ideas into real working systems."
-  />
 </div>
 
 ---
