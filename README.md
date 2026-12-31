@@ -41,20 +41,9 @@
 
 ---
 
-<img align="right" alt="Coding" width="380" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
-
-
-### 💫 About Me
-
-- 🧩 Curious mind passionate about exploring and solving problems.
-- ⚡ Learn by experimenting, building, breaking, and rebuilding.
-- 🔌 Interested in AI, software, and hardware innovation.
-- 🎯 Always learning, improving, and pushing boundaries.
-- 💡 Turning creative ideas into practical projects.
-- 🌱 Believe in continuous growth, consistency, and creativity.
-- 🚀 Aspiring engineer focused on building meaningful technology.
-  
-<br clear="right"/>
+<div align="center">
+  <img src="./about-me-coding.svg?v=2" width="100%" alt="About Me: curious problem solver who learns by building, interested in AI, software and hardware, and aiming to build meaningful technology."/>
+</div>
 
 
 ---
@@ -75,17 +64,9 @@
 
 ---
 
-
-## 🚀 What I Do
-
 <div align="center">
-
-| 🤖 AI Applications | 🎨 UI/UX Design | ⚙️ Automation | 🔌 Hardware |
-|:---:|:---:|:---:|:---:|
-| Python-powered AI tools | Clean, modern interfaces | Smart workflows with n8n | Arduino & Raspberry Pi & ESP 32|
-
+  <img src="./what-i-do.svg?v=1" width="100%" alt="What I Do: AI applications with Python, clean UI/UX design, automation with n8n, and hardware with Arduino, Raspberry Pi and ESP32."/>
 </div>
-
 
 ---
 
