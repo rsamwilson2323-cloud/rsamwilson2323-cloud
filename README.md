@@ -49,7 +49,6 @@
 
 ---
 
-
 ### 👨‍💻 Programming Languages
 
 <p align="center">
@@ -87,10 +86,6 @@
   <a href="https://huggingface.co/"><img src="./assets/hugging-face.svg" height="40" alt="Hugging Face"/></a>
   <a href="https://ai.google.dev/"><img src="./assets/google-gemini.svg" height="40" alt="Google Gemini"/></a>
   <a href="https://ngrok.com/"><img src="./assets/ngrok.svg" height="40" alt="ngrok"/></a>
-  <a href="https://en.wikipedia.org/wiki/Generative_artificial_intelligence"><img src="./assets/generative-ai.svg" height="40" alt="Generative AI"/></a>
-  <a href="https://en.wikipedia.org/wiki/Large_language_model"><img src="./assets/llms.svg" height="40" alt="LLMs"/></a>
-  <a href="https://en.wikipedia.org/wiki/Intelligent_agent"><img src="./assets/ai-agents.svg" height="40" alt="AI Agents"/></a>
-  <a href="https://en.wikipedia.org/wiki/Prompt_engineering"><img src="./assets/prompt-engineering.svg" height="40" alt="Prompt Engineering"/></a>
 </p>
 
 ### 👁️ Computer Vision & Image Processing
@@ -99,27 +94,14 @@
   <a href="https://opencv.org/"><img src="./assets/opencv.svg" height="40" alt="OpenCV"/></a>
   <a href="https://www.ultralytics.com/"><img src="./assets/yolo.svg" height="40" alt="YOLO"/></a>
   <a href="https://ai.google.dev/edge/mediapipe/solutions/guide"><img src="./assets/mediapipe.svg" height="40" alt="MediaPipe"/></a>
-  <a href="https://en.wikipedia.org/wiki/Computer_vision"><img src="./assets/computer-vision.svg" height="40" alt="Computer Vision"/></a>
-  <a href="https://en.wikipedia.org/wiki/Object_detection"><img src="./assets/object-detection.svg" height="40" alt="Object Detection"/></a>
-  <a href="https://en.wikipedia.org/wiki/Multiple_object_tracking"><img src="./assets/object-tracking.svg" height="40" alt="Object Tracking"/></a>
-  <a href="https://en.wikipedia.org/wiki/Digital_image_processing"><img src="./assets/image-processing.svg" height="40" alt="Image Processing"/></a>
-  <a href="https://en.wikipedia.org/wiki/Facial_recognition_system"><img src="./assets/face-recognition.svg" height="40" alt="Face Recognition"/></a>
-  <a href="https://en.wikipedia.org/wiki/Video_processing"><img src="./assets/video-processing.svg" height="40" alt="Video Processing"/></a>
 </p>
 
-
-</div>
-
 ### 🔌 Hardware, IoT & Robotics
-
 
 <p align="center">
   <a href="https://www.arduino.cc/"><img src="./assets/arduino.svg" height="40" alt="Arduino"/></a>
   <a href="https://www.raspberrypi.com/"><img src="./assets/raspberry-pi.svg" height="40" alt="Raspberry Pi"/></a>
   <a href="https://www.espressif.com/en/products/socs/esp32"><img src="./assets/esp32.svg" height="40" alt="ESP32"/></a>
-  <a href="https://en.wikipedia.org/wiki/Microcontroller"><img src="./assets/microcontrollers.svg" height="40" alt="Microcontrollers"/></a>
-  <a href="https://en.wikipedia.org/wiki/Sensor"><img src="./assets/sensors.svg" height="40" alt="Sensors"/></a>
-  <a href="https://en.wikipedia.org/wiki/Hardware_interface"><img src="./assets/hardware-integration.svg" height="40" alt="Hardware Integration"/></a>
 </p>
 
 ### 🎨 UI/UX & Design
@@ -128,10 +110,7 @@
   <a href="https://www.figma.com/"><img src="./assets/figma.svg" height="40" alt="Figma"/></a>
   <a href="https://www.canva.com/"><img src="./assets/canva.svg" height="40" alt="Canva"/></a>
   <a href="https://www.blender.org/"><img src="./assets/blender.svg" height="40" alt="Blender"/></a>
-  <a href="https://en.wikipedia.org/wiki/User_interface_design"><img src="./assets/ui-ux-design.svg" height="40" alt="UI/UX Design"/></a>
-  <a href="https://en.wikipedia.org/wiki/Website_wireframe"><img src="./assets/wireframing.svg" height="40" alt="Wireframing"/></a>
 </p>
-
 
 ### 🛠️ Developer Tools & Platforms
 
@@ -156,18 +135,6 @@
 <p align="center">
   <a href="https://powerbi.microsoft.com/"><img src="./assets/power-bi.svg" height="40" alt="Power BI"/></a>
   <a href="https://www.microsoft.com/en-us/microsoft-365/excel"><img src="./assets/excel.svg" height="40" alt="Excel"/></a>
-</p>
-
-### 🧩 Development Concepts
-
-<p align="center">
-  <a href="https://en.wikipedia.org/wiki/Full-stack"><img src="./assets/full-stack-development.svg" height="40" alt="Full-Stack Development"/></a>
-  <a href="https://en.wikipedia.org/wiki/Software_architecture"><img src="./assets/software-architecture.svg" height="40" alt="Software Architecture"/></a>
-  <a href="https://en.wikipedia.org/wiki/Problem_solving"><img src="./assets/problem-solving.svg" height="40" alt="Problem Solving"/></a>
-  <a href="https://en.wikipedia.org/wiki/Data_structure"><img src="./assets/dsa.svg" height="40" alt="DSA"/></a>
-  <a href="https://en.wikipedia.org/wiki/Object-oriented_programming"><img src="./assets/oop.svg" height="40" alt="OOP"/></a>
-  <a href="https://en.wikipedia.org/wiki/Automation"><img src="./assets/automation.svg" height="40" alt="Automation"/></a>
-  <a href="https://en.wikipedia.org/wiki/Real-time_computing"><img src="./assets/real-world-systems.svg" height="40" alt="Real-World Systems"/></a>
 </p>
 
 ---
