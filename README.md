@@ -23,8 +23,7 @@
 ---
 
 <p align="center">
-  <img src="./SAM-ID.svg?v=1" alt="Sam Wilson ID Badge" width="31%" align="middle"/>
-  <img src="./about-me.svg?v=1" alt="About Sam Wilson: B.E. CSE (AI &amp; ML) student building AI, computer vision, robotics and full-stack projects" width="64%" align="middle"/>
+  <img src="./about-card.svg?v=1" width="100%" alt="Sam Wilson ID badge and introduction: B.E. CSE (AI &amp; ML) student building AI, computer vision, robotics and full-stack projects"/>
 </p>
 
 <br/>
