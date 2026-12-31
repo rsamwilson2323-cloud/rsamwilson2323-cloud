@@ -177,9 +177,7 @@
   <a href="https://www.microsoft.com/en-us/microsoft-365/excel"><img src="./assets/excel.svg" height="40" alt="Excel"/></a>
 </p>
 
-<div align="left">
-  <img src="./assets/title-development-concepts.svg" width="100%" alt="🧩 Development Concepts"/>
-</div>
+### 🧩 Development Concepts
 
 <p align="center">
   <a href="https://en.wikipedia.org/wiki/Full-stack"><img src="./assets/full-stack-development.svg" height="40" alt="Full-Stack Development"/></a>
